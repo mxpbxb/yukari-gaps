@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "yukari_gap:item/yukari_umbrella",
+    "layer1": "yukari_gap:item/yukari_umbrella_ribbon"
+  }
+}

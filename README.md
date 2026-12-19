@@ -35,7 +35,7 @@ Install both from the launcher's Mods page, then press Build:
   Do it again to make it a Yukari Gap again. Each use
   takes the umbrella, in Creative too: each umbrella is good for one use. Umbrellas can't be
   crafted: Yukari (Touhou Mobs) drops one 70 times in 100 when she is beaten, and Yukari Great Doll
-  every time. A Yukari who comes through a global gap is always the Great Doll. It is drawn as Touhou Items' parasol, so install that mod to see it.
+  every time. A Yukari who comes through a global gap is always the Great Doll. It is drawn as Touhou Items Mod's Gap Folding Umbrella (by kuro-anco, used with permission).
 - **Right-click** any gap for every other gap you may use (found, global, or shared with you): tiles in rows, a new row when one is full,
   and a scroll bar when there are more than fit. Hover over one for where it is; click it to go.
 - **Travel is free**, however far, and to any dimension.
