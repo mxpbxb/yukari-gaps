@@ -43,6 +43,8 @@ Install both from the launcher's Mods page, then press Build:
   her owner's portable gap: right-click her with an empty hand for the same screen, and she follows
   you through. It only goes one way: she is never on the list.
 - **Sneak and right-click** your own gap to rename it, change its lock or who it is shared with.
+- **Ask for a locked gap**: sneak and right-click one you have found. Its owner gets one message about it, at
+  once or when they next join; clicking it writes `/gap share <player> <gap>` into their chat bar to send.
 - In the world the gap is pipef0x's Yukari Gap Demo look: an S-shaped gap that slowly breathes, full of
   drifting purple fog and wandering eyes, with a red bow swinging at each tip. It always turns to face you.
   You can walk into it. Click or break it up at the picture, in the block above the one you placed
